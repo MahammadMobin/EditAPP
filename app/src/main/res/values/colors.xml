@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette: Deep indigo-violet, premium and professional -->
+    <color name="md_theme_light_primary">#4A3D8F</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E6DEFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#0E004A</color>
+    <color name="md_theme_light_secondary">#605B71</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#E7DFF8</color>
+    <color name="md_theme_light_onSecondaryContainer">#1C192B</color>
+    <color name="md_theme_light_tertiary">#7C5263</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#FFD9E5</color>
+    <color name="md_theme_light_onTertiaryContainer">#301120</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    <color name="md_theme_light_background">#FFFBFF</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_surface">#FFFBFF</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_surfaceVariant">#E7E0EB</color>
+    <color name="md_theme_light_onSurfaceVariant">#49454E</color>
+    <color name="md_theme_light_outline">#7A757F</color>
+    <color name="md_theme_light_outlineVariant">#CBC4CF</color>
+    <color name="md_theme_light_inverseSurface">#313033</color>
+    <color name="md_theme_light_inverseOnSurface">#F4EFF4</color>
+    <color name="md_theme_light_inversePrimary">#CABEFF</color>
+    <color name="md_theme_light_surfaceTint">#4A3D8F</color>
+
+    <!-- Dark theme colors -->
+    <color name="md_theme_dark_primary">#CABEFF</color>
+    <color name="md_theme_dark_onPrimary">#1F0F5F</color>
+    <color name="md_theme_dark_primaryContainer">#362777</color>
+    <color name="md_theme_dark_onPrimaryContainer">#E6DEFF</color>
+    <color name="md_theme_dark_secondary">#CBC3DC</color>
+    <color name="md_theme_dark_onSecondary">#322E41</color>
+    <color name="md_theme_dark_secondaryContainer">#484458</color>
+    <color name="md_theme_dark_onSecondaryContainer">#E7DFF8</color>
+    <color name="md_theme_dark_tertiary">#EFB8CA</color>
+    <color name="md_theme_dark_onTertiary">#492535</color>
+    <color name="md_theme_dark_tertiaryContainer">#623B4C</color>
+    <color name="md_theme_dark_onTertiaryContainer">#FFD9E5</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_dark_background">#1C1B1F</color>
+    <color name="md_theme_dark_onBackground">#E6E1E5</color>
+    <color name="md_theme_dark_surface">#1C1B1F</color>
+    <color name="md_theme_dark_onSurface">#E6E1E5</color>
+    <color name="md_theme_dark_surfaceVariant">#49454E</color>
+    <color name="md_theme_dark_onSurfaceVariant">#CBC4CF</color>
+    <color name="md_theme_dark_outline">#958E99</color>
+    <color name="md_theme_dark_outlineVariant">#49454E</color>
+    <color name="md_theme_dark_inverseSurface">#E6E1E5</color>
+    <color name="md_theme_dark_inverseOnSurface">#313033</color>
+    <color name="md_theme_dark_inversePrimary">#4A3D8F</color>
+    <color name="md_theme_dark_surfaceTint">#CABEFF</color>
+
+    <!-- Document type accent colors -->
+    <color name="color_pdf">#E53935</color>
+    <color name="color_docx">#1565C0</color>
+    <color name="color_pptx">#E64A19</color>
+    <color name="color_xlsx">#2E7D32</color>
+    <color name="color_txt">#546E7A</color>
+    <color name="color_image">#7B1FA2</color>
+
+    <!-- Annotation colors -->
+    <color name="annotation_yellow">#FFEB3B</color>
+    <color name="annotation_green">#4CAF50</color>
+    <color name="annotation_blue">#2196F3</color>
+    <color name="annotation_pink">#E91E63</color>
+    <color name="annotation_orange">#FF9800</color>
+    <color name="annotation_red">#F44336</color>
+
+    <!-- Shimmer -->
+    <color name="shimmer_base">#E0E0E0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+    <color name="shimmer_base_dark">#2C2C2C</color>
+    <color name="shimmer_highlight_dark">#3C3C3C</color>
+</resources>

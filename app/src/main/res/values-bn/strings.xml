@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ডকসুইট</string>
+
+    <string name="nav_home">হোম</string>
+    <string name="nav_search">খুঁজুন</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <string name="home_recent">সাম্প্রতিক</string>
+    <string name="home_all_files">সকল ফাইল</string>
+    <string name="home_favorites">পছন্দসই</string>
+    <string name="home_folders">ফোল্ডার</string>
+    <string name="home_quick_tools">কুইক টুলস</string>
+    <string name="home_see_all">সব দেখুন</string>
+    <string name="home_no_documents">কোনো ডকুমেন্ট নেই</string>
+    <string name="home_no_documents_subtitle">প্রথম ডকুমেন্ট খুলতে + চাপুন</string>
+    <string name="home_open_file">ফাইল খুলুন</string>
+
+    <string name="tool_merge_pdf">PDF মার্জ</string>
+    <string name="tool_split_pdf">PDF বিভক্ত</string>
+    <string name="tool_compress">সংকুচিত</string>
+    <string name="tool_image_to_pdf">ছবি থেকে PDF</string>
+    <string name="tool_scan">স্ক্যান</string>
+    <string name="tool_convert">রূপান্তর</string>
+
+    <string name="pdf_viewer">PDF ভিউয়ার</string>
+    <string name="pdf_page_of">পৃষ্ঠা %1$d / %2$d</string>
+    <string name="pdf_loading">ডকুমেন্ট লোড হচ্ছে…</string>
+    <string name="pdf_error">ডকুমেন্ট লোড করতে ব্যর্থ</string>
+    <string name="pdf_search_in_document">ডকুমেন্টে খুঁজুন</string>
+
+    <string name="file_options">ফাইল অপশন</string>
+    <string name="action_favorite">পছন্দসই</string>
+    <string name="action_unfavorite">পছন্দসই সরান</string>
+    <string name="action_rename">নাম পরিবর্তন</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_print">প্রিন্ট</string>
+    <string name="action_info">তথ্য</string>
+    <string name="action_move">ফোল্ডারে সরান</string>
+    <string name="action_tag">ট্যাগ</string>
+    <string name="action_lock">লক</string>
+    <string name="action_unlock">আনলক</string>
+
+    <string name="search_hint">ডকুমেন্ট খুঁজুন…</string>
+    <string name="search_no_results">কোনো ফলাফল পাওয়া যায়নি</string>
+
+    <string name="settings_appearance">চেহারা</string>
+    <string name="settings_theme">থিম</string>
+    <string name="settings_theme_light">হালকা</string>
+    <string name="settings_theme_dark">গাঢ়</string>
+    <string name="settings_theme_system">সিস্টেম ডিফল্ট</string>
+    <string name="settings_true_black">সত্যিকার কালো ডার্ক মোড</string>
+    <string name="settings_security">নিরাপত্তা</string>
+    <string name="settings_app_lock">অ্যাপ লক</string>
+    <string name="settings_app_lock_desc">বায়োমেট্রিক প্রমাণীকরণ প্রয়োজন</string>
+    <string name="settings_reading">পড়া</string>
+    <string name="settings_default_view">ডিফল্ট PDF ভিউ</string>
+    <string name="settings_continuous">অবিরত স্ক্রল</string>
+    <string name="settings_page_by_page">পৃষ্ঠায় পৃষ্ঠায়</string>
+    <string name="settings_about">সম্পর্কে</string>
+    <string name="settings_version">সংস্করণ</string>
+    <string name="settings_privacy">গোপনীয়তা নীতি</string>
+
+    <string name="cancel">বাতিল</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="delete">মুছুন</string>
+    <string name="error_generic">কিছু ভুল হয়েছে</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+
+    <string name="cd_open_file">একটি ফাইল খুলুন</string>
+    <string name="cd_file_thumbnail">ফাইল থাম্বনেইল</string>
+    <string name="cd_favorite">পছন্দসই টগল</string>
+    <string name="cd_more_options">আরও অপশন</string>
+    <string name="cd_back">পিছনে যান</string>
+    <string name="cd_search">খুঁজুন</string>
+</resources>

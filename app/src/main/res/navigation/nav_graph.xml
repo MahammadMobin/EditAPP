@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Core screens -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.docsuite.app.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_pdfViewerFragment"
+            app:destination="@id/pdfViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_docxViewerFragment"
+            app:destination="@id/docxViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_xlsxViewerFragment"
+            app:destination="@id/xlsxViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_pptxViewerFragment"
+            app:destination="@id/pptxViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_textViewerFragment"
+            app:destination="@id/textViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_imageViewerFragment"
+            app:destination="@id/imageViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_pdfToolsFragment"
+            app:destination="@id/pdfToolsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_scannerFragment"
+            app:destination="@id/scannerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.docsuite.app.ui.search.SearchFragment"
+        android:label="@string/nav_search"
+        tools:layout="@layout/fragment_search" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.docsuite.app.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- Security & Onboarding -->
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.docsuite.app.ui.onboarding.OnboardingFragment"
+        tools:layout="@layout/fragment_onboarding">
+        <action
+            android:id="@+id/action_onboardingFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/biometricLockFragment"
+        android:name="com.docsuite.app.ui.security.BiometricLockFragment"
+        tools:layout="@layout/fragment_biometric_lock">
+        <action
+            android:id="@+id/action_biometricLockFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Viewers -->
+    <fragment
+        android:id="@+id/pdfViewerFragment"
+        android:name="com.docsuite.app.ui.pdf.viewer.PdfViewerFragment"
+        android:label="@string/pdf_viewer"
+        tools:layout="@layout/fragment_pdf_viewer">
+        <argument
+            android:name="documentId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_pdfViewerFragment_to_pdfSearchFragment"
+            app:destination="@id/pdfSearchFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pdfSearchFragment"
+        android:name="com.docsuite.app.ui.pdf.search.PdfSearchFragment"
+        android:label="@string/pdf_search_title"
+        tools:layout="@layout/fragment_pdf_search" />
+
+    <fragment
+        android:id="@+id/docxViewerFragment"
+        android:name="com.docsuite.app.ui.viewer.docx.DocxViewerFragment"
+        tools:layout="@layout/fragment_doc_viewer">
+        <argument
+            android:name="documentUri"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/xlsxViewerFragment"
+        android:name="com.docsuite.app.ui.viewer.xlsx.XlsxViewerFragment"
+        tools:layout="@layout/fragment_xlsx_viewer">
+        <argument
+            android:name="documentUri"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pptxViewerFragment"
+        android:name="com.docsuite.app.ui.viewer.pptx.PptxViewerFragment"
+        tools:layout="@layout/fragment_pptx_viewer">
+        <argument
+            android:name="documentUri"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/textViewerFragment"
+        android:name="com.docsuite.app.ui.viewer.text.TextViewerFragment"
+        tools:layout="@layout/fragment_doc_viewer">
+        <argument
+            android:name="documentUri"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/imageViewerFragment"
+        android:name="com.docsuite.app.ui.viewer.image.ImageViewerFragment"
+        tools:layout="@layout/fragment_image_viewer">
+        <argument
+            android:name="documentUri"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Tools -->
+    <fragment
+        android:id="@+id/pdfToolsFragment"
+        android:name="com.docsuite.app.ui.tools.PdfToolsFragment"
+        tools:layout="@layout/fragment_pdf_tools" />
+
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.docsuite.app.ui.scanner.ScannerFragment"
+        tools:layout="@layout/fragment_scanner" />
+
+</navigation>

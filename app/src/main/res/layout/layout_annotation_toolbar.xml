@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/annotation_toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:layout_marginHorizontal="@dimen/spacing_l"
+    android:layout_marginBottom="@dimen/spacing_xxl"
+    android:visibility="gone"
+    app:cardCornerRadius="@dimen/corner_l"
+    app:cardElevation="8dp"
+    app:cardBackgroundColor="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/spacing_s"
+        android:paddingVertical="@dimen/spacing_s">
+
+        <!-- Highlight -->
+        <ImageView
+            android:id="@+id/btn_highlight"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:contentDescription="Highlight"
+            android:padding="@dimen/spacing_m"
+            android:src="@drawable/ic_highlight"
+            app:tint="@color/annotation_yellow" />
+
+        <!-- Freehand draw -->
+        <ImageView
+            android:id="@+id/btn_draw"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:contentDescription="Draw"
+            android:padding="@dimen/spacing_m"
+            android:src="@drawable/ic_draw"
+            app:tint="?attr/colorOnSurface" />
+
+        <!-- Text note -->
+        <ImageView
+            android:id="@+id/btn_note"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:contentDescription="Add note"
+            android:padding="@dimen/spacing_m"
+            android:src="@drawable/ic_note"
+            app:tint="?attr/colorOnSurface" />
+
+        <!-- Underline -->
+        <ImageView
+            android:id="@+id/btn_underline"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:contentDescription="Underline"
+            android:padding="@dimen/spacing_m"
+            android:src="@drawable/ic_underline"
+            app:tint="?attr/colorOnSurface" />
+
+        <!-- Color picker button -->
+        <ImageView
+            android:id="@+id/btn_color_picker"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:contentDescription="Choose color"
+            android:padding="@dimen/spacing_m"
+            android:src="@drawable/ic_color_palette"
+            app:tint="?attr/colorPrimary" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
